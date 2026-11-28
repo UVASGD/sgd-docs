@@ -29,6 +29,7 @@ Welcome to the Resources for ~~Jammers~~ Game Devs subwiki! There's a ton of stu
 * [Pixlr](http://pixlr.com/editor/)
 * [Piskel](http://www.piskelapp.com/) - Online Pixelart & Sprite Editor
 * [Shoebox](http://renderhjs.net/shoebox/) 
+* [SpriteSheet.dev](https://spritesheet.dev/) - Free browser tool to pack frames or a GIF into a sprite sheet and cut sheets back into frames
 * [2D Sprite Sketchpad](https://goo.gl/drj1Xd) - Physical book
 
 ### Source Control
